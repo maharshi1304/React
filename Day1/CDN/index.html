@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>React UMD Example</title>
+  <style>
+     div {
+      margin: 0px;
+      padding: 0px;
+      border-radius: 15px;
+    }
+    a{
+        text-decoration: none;
+        margin : 35px;
+        font-size: large;
+        font-weight: 600;
+
+    }
+
+    a:hover{
+        color: blue;
+        border-bottom: 2px solid rgb(38, 0, 255);
+    }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+   
+
+  <!-- React UMD builds -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <!-- Babel JS cdn set up to run JSX file  -->
+   <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  <script type="text/babel">
+    const root = ReactDOM.createRoot(document.getElementById("root"));
+
+    //const pTag = React.createElement("p", { id: "box", className: "hi" }, "hello world");
+    //const list = React.createElement("ul", null, [
+      //React.createElement("li", null, "apple"),
+      //React.createElement("li", null, "ball"),
+      //React.createElement("li", null, "cow")
+    //]);
+
+    // To render both, wrap them in a container (like a div)
+    //const container = React.createElement("div", null, [pTag, list]); or
+    // root.render(container)
+    
+    //root.render([pTag, list]);
+      //root.render(pTag)
+      //root.render(list)
+     /* let count = 10;
+      let time = 10
+
+      function SayHi()
+      {
+         // logic Part of javascript written there
+           let styleObj = {backgroundColor: "red"}
+           let arr = ["apple", "cat", "rat"]
+         
+        return (
+            <div style= {{styleObj}} classname="abc" id="box">
+                <h1>{time > 12 ? "Good Afternoon" : "Good Morning"}</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum corrupti delectus iure sed eum laborum unde assumenda labore molestias atque, maiores laudantium perspiciatis porro, vel beatae fuga fugit dolorem reiciendis.
+                Dolores ab a voluptatibus aut eligendi aperiam saepe vel itaque voluptatum fuga hic est accusantium reiciendis, quisquam illo blanditiis veniam perferendis. Placeat numquam animi quia. Cumque ad sequi facilis autem.</p>
+
+                <ul>
+                    <li>{arr[0]}</li>
+                    <li>{arr[1]}</li>
+                    <li>{arr[2]}</li>
+                    <li>{count}</li>
+                </ul>
+            </div>
+        )
+      }
+
+      root.render(SayHi());
+      */
+
+      const navbar = () => {
+
+        let styleObj = {backgroundColor:"pink", display: "flex", justifyContent: "space-between", alignItems: "center", height: "80px", padding: "0 20px"}
+        return (
+            <div style={styleObj}>
+                <h3>logo</h3>
+
+               <div>
+                <a href="" target="_blank">Home</a>
+                <a href="" target="_blank">About</a>
+                <a href="" target="_blank">Contact Us</a>
+               </div>
+                
+            </div>
+        )
+      }
+
+      root.render(navbar())
+  </script>
+</body>
+</html>
